@@ -1,0 +1,50 @@
+# Rambling Box Creative — robots.txt
+# AI-Ready configuration per Taptico AI Web Stack SOP v1.3
+
+# ─── Allow AI search & retrieval bots (drive referral traffic) ───────────────
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ChatGPT-Agent
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: CopilotBot
+Allow: /
+
+# ─── Block training-only bots (consume content, zero referral traffic) ────────
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+# Meta-ExternalAgent: #1 largest AI crawler by volume, returns ZERO referrals
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+# ─── All other crawlers ───────────────────────────────────────────────────────
+User-agent: *
+Allow: /
+
+Sitemap: https://www.ramblingbox.com/sitemap.xml
